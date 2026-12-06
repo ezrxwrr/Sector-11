@@ -181,6 +181,9 @@ public class Health : MonoBehaviour
             return;
         }
 
+        GameInventory.EnsureExists().AddMoney(1000);
+        SetHitFeedback("+Rp 1,000");
+
         if (destroyOnDeath)
         {
             Destroy(gameObject, destroyDelay);
