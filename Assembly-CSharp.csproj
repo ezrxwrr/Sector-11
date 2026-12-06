@@ -50,23 +50,32 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\_Project\Scripts\ExtractionZone.cs" />
+    <Compile Include="Assets\_Project\Scripts\FinalPolishDirector.cs" />
+    <Compile Include="Assets\_Project\Scripts\RaidSummaryUI.cs" />
+    <Compile Include="Assets\_Project\Scripts\CollectiblesGroup.cs" />
     <Compile Include="Assets\_Project\Scripts\AmmoCrate.cs" />
     <Compile Include="Assets\_Project\Scripts\ZoneEnemyAI.cs" />
     <Compile Include="Assets\_Project\Scripts\WeaponAimAligner.cs" />
+    <Compile Include="Assets\_Project\Scripts\EnvironmentGroup.cs" />
     <Compile Include="Assets\_Project\Scripts\PlayerShooter.cs" />
     <Compile Include="Assets\_Project\Scripts\ArmPoseOffset.cs" />
     <Compile Include="Assets\_Project\Scripts\CameraFollow.cs" />
+    <Compile Include="Assets\_Project\Scripts\InventoryUI.cs" />
     <Compile Include="Assets\_Project\Scripts\FleaMarketTerminal.cs" />
     <Compile Include="Assets\_Project\Scripts\RaidDeployTerminal.cs" />
     <Compile Include="Assets\_Project\Scripts\PlayerController.cs" />
     <Compile Include="Assets\_Project\Scripts\WaterFiltrationSpot.cs" />
+    <Compile Include="Assets\_Project\Scripts\RaidSeedDirector.cs" />
     <Compile Include="Assets\_Project\Scripts\InventoryHUD.cs" />
     <Compile Include="Assets\_Project\Scripts\Health.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
     <Compile Include="Assets\_Project\Scripts\VisionCone.cs" />
+    <Compile Include="Assets\_Project\Scripts\CameraBuildingFade.cs" />
     <Compile Include="Assets\_Project\Scripts\LootPickup.cs" />
     <Compile Include="Assets\_Project\Scripts\GameInventory.cs" />
     <Compile Include="Assets\_Project\Scripts\FlashlightToggle.cs" />
+    <Compile Include="Assets\_Project\Scripts\CombatHUD.cs" />
+    <Compile Include="Assets\_Project\Scripts\BaseStorageCrate.cs" />
     <Compile Include="Assets\_Project\Scripts\BaseLampSpot.cs" />
   </ItemGroup>
   <ItemGroup>

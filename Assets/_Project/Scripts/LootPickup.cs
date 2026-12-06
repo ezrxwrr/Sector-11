@@ -12,6 +12,12 @@ public class LootPickup : MonoBehaviour
 
     private bool playerInRange;
 
+    public void Configure(MaterialType type, string itemLabel)
+    {
+        materialType = type;
+        displayName = itemLabel;
+    }
+
     private void Awake()
     {
         Collider col = GetComponent<Collider>();

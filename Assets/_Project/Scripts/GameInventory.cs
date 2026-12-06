@@ -79,6 +79,8 @@ public class GameInventory : MonoBehaviour
 
     public int BackpackCapacity = 10;
 
+    public string CurrentSeed { get; private set; } = "SEC11-1042";
+
     public event Action OnChanged;
 
     private void Awake()
@@ -107,6 +109,21 @@ public class GameInventory : MonoBehaviour
         return go.AddComponent<GameInventory>();
     }
 
+    public void SetSeed(string newSeed)
+    {
+        CurrentSeed = string.IsNullOrWhiteSpace(newSeed) ? "SEC11-0001" : newSeed.Trim().ToUpper();
+    }
+
+    public void GenerateRandomSeed()
+    {
+        CurrentSeed = $"SEC11-{UnityEngine.Random.Range(1000, 9999)}";
+    }
+
+    public int GetSeedHash()
+    {
+        return string.IsNullOrEmpty(CurrentSeed) ? 11042 : CurrentSeed.GetHashCode();
+    }
+
     public bool TrySpendMoney(int amount)
     {
         if (amount < 0 || Currency < amount) return false;
@@ -127,6 +144,14 @@ public class GameInventory : MonoBehaviour
         if (amount <= 0) return;
         stash[type] += amount;
         OnChanged?.Invoke();
+    }
+
+    public bool TryTakeFromStash(MaterialType type, int amount = 1)
+    {
+        if (amount <= 0 || stash[type] < amount) return false;
+        stash[type] -= amount;
+        OnChanged?.Invoke();
+        return true;
     }
 
     public bool TrySellFromStash(MaterialType type, int amount = 1)
