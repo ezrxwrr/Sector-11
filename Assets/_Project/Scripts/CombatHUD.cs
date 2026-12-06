@@ -139,7 +139,7 @@ public class CombatHUD : MonoBehaviour
         if (inv != null)
         {
             carryText.text = SceneManager.GetActiveScene().name == "_Base"
-                ? "MONEY  $" + inv.Money
+                ? "CREDITS  " + inv.Currency.ToString("N0") + " CR"
                 : "BACKPACK  " + inv.GetBackpackTotal() + " / " + inv.BackpackCapacity;
         }
     }
@@ -211,7 +211,7 @@ public class CombatHUD : MonoBehaviour
         RectTransform prt = panel.rectTransform;
         prt.anchorMin = prt.anchorMax = new Vector2(0f, 0f);
         prt.pivot = new Vector2(0f, 0f);
-        prt.anchoredPosition = new Vector2(24f, 24f);
+        prt.anchoredPosition = new Vector2(24f, 90f);
         prt.sizeDelta = new Vector2(380f, 100f);
 
         var vlg = panel.gameObject.AddComponent<VerticalLayoutGroup>();
