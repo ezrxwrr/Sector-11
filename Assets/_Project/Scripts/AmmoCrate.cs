@@ -121,7 +121,6 @@ public class AmmoCrate : MonoBehaviour
 
     private bool IsPlayerNearChest()
     {
-        if (playerInTrigger) return true;
         if (playerTransform == null)
         {
             GameObject p = GameObject.FindGameObjectWithTag("Player");
@@ -226,11 +225,7 @@ public class AmmoCrate : MonoBehaviour
             alignment = TextAnchor.UpperCenter
         };
 
-        if (isLooted)
-        {
-            GUI.Box(new Rect(x, y, width, height), "\nSUPPLY CHEST [EMPTY]", boxStyle);
-            return;
-        }
+        if (isLooted) return;
 
         if (!isOpened)
         {
