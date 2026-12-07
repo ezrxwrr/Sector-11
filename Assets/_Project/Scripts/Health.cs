@@ -184,10 +184,8 @@ public class Health : MonoBehaviour
         GameInventory.EnsureExists().AddMoney(1000);
         SetHitFeedback("+Rp 1,000");
 
-        if (destroyOnDeath)
-        {
-            Destroy(gameObject, destroyDelay);
-        }
+        ZoneEnemyAI enemyroot = GetComponentInParent<ZoneEnemyAI>();
+        Destroy(enemyroot != null ? enemyroot.gameObject : gameObject, destroyOnDeath ? destroyDelay : 0.1f);
     }
 
     private void ReturnToBaseAfterDeath()

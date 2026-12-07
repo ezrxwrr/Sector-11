@@ -1697,6 +1697,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InventoryHUD
   isInBase: 1
+  isOpen: 0
 --- !u!114 &1118385772
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1719,7 +1720,7 @@ MonoBehaviour:
   hasBodyArmor: 0
   bodyArmorReduction: 0.4
   limbDamageMultiplier: 0.65
-  showPlayerHealthHUD: 1
+  showPlayerHealthHUD: 0
   showLastHitHUD: 1
   onHealthChanged:
     m_PersistentCalls:
@@ -1763,7 +1764,7 @@ MonoBehaviour:
   tracerDuration: 0.045
   tracerColor: {r: 1, g: 0.85, b: 0.3, a: 1}
   shootParameterName: Shoot
-  showAmmoHUD: 1
+  showAmmoHUD: 0
 --- !u!114 &1118385774
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2810,6 +2811,74 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0dd9da1a011cab0498e59fad9ea232eb, type: 3}
+--- !u!1 &2033664907
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2033664910}
+  - component: {fileID: 2033664909}
+  - component: {fileID: 2033664908}
+  m_Layer: 0
+  m_Name: RaidDeployTerminal
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2033664908
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2033664907}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d746504c77e2d7e4dbf823bbdfd024e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RaidDeployTerminal
+  combatSceneName: _Combat
+  playerTag: Player
+--- !u!65 &2033664909
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2033664907}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!4 &2033664910
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2033664907}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.37902, y: 0, z: 2.65983}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2058344397
 GameObject:
   m_ObjectHideFlags: 0
@@ -3012,3 +3081,4 @@ SceneRoots:
   - {fileID: 1024001510}
   - {fileID: 1470878649}
   - {fileID: 558310284}
+  - {fileID: 2033664910}

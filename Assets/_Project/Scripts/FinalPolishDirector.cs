@@ -8,7 +8,7 @@ using UnityEngine.InputSystem;
 public class FinalPolishDirector : MonoBehaviour
 {
     [Header("UI Scale Adjustment for Sina's Canvas")]
-    [SerializeField] private Vector2 targetReferenceResolution = new Vector2(2560f, 1440f);
+    [SerializeField] private Vector2 targetReferenceResolution = new Vector2(3840f, 2160f);
 
     private AudioSource sfxSource;
     private AudioClip beepClip;
